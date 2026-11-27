@@ -113,6 +113,7 @@ Please cite this repository as:
 + [Sponge Thread Reader](https://sponge.computer/tools/thread-reader) - Free web tool that unrolls an X (Twitter) thread from its link into one page you can copy as Markdown or save as a PDF. Also reads Threads, Bluesky and Hacker News threads. No signup.
 + [Caption Character Counter](https://bestlatestapps.com/tools/caption-counter/) - Free browser counter for characters, words, hashtags and mentions against the X (Twitter) post limit, with Instagram, TikTok, YouTube and LinkedIn limits side by side. Flags duplicate hashtags. No signup.
 + [X Media Downloader](https://spacedownloader.io) - Free web tool that downloads X (Twitter) videos in original quality, Spaces and broadcasts as MP3 (live Spaces are recorded as they air), GIFs as MP4 and full-size images. No account or X login.
++ [XBlueV](https://xbluev.com/en) - Toolbox for X/Twitter creators: shadowban checks, follow-back and unfollow lists, daily Chinese-language ranking boards, a creator eligibility pre-check, and a public-data API with MCP. Free plan available; paid plans from $5.9/month. Chrome/Edge extension on the Chrome Web Store.
 
 <!-- Browser Extensions -->
 ## Browser Extensions
@@ -146,6 +147,7 @@ Please cite this repository as:
 + [Muffle](https://usemuffle.com) - Turns off the X feed while posting, replies and DMs keep working, with an optional daily limit. Also hides people by the words in their bio, shows who unfollowed you and searches your bookmarks. Runs locally, no login. Freemium.
 + [Creel](https://chromewebstore.google.com/detail/beildllmkhjnebibpaenchhkoalacgkk?utm_source=awesome-twitter-tools&utm_medium=directory&utm_campaign=listing) - Exports your X bookmarks with folders, likes, posts, followers and lists to CSV, Excel and JSON, locally in your browser. Free up to 1,000 records per export; paid plans are one-time.
 + [Social Media Bot](https://www.pelock.com/products/social-media-bot) - Automate likes/unlikes, follows/unfollows, reposts/unreposts, bookmarking on X. Highly customizable, localized in 45 languages. Compatible with Chrome, Firefox, Edge.
++ [XBlueV · X (Twitter) Follower Assistant](https://chromewebstore.google.com/detail/lcecbkppdjojmblmmkphoifapginnagc) - Chrome/Edge sidebar on x.com to find accounts that didn't follow you back or unfollowed you, plus recent impressions. Free, no X password required.
 
 <!-- Research Papers -->
 ## Research Papers
